@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 170">
+<defs>
+<linearGradient id="sky"><stop stop-color="#bde8ed" stop-opacity="0"/><stop offset="1" stop-color="#bde8ed"/></linearGradient>
+<g id="tree"><ellipse cy="-27" rx="11" ry="23" fill="#48b6a2"/><path d="M0 0v-36m0 24 7-12m-7 5-6-9" stroke="#176578" fill="none" stroke-width="2"/></g>
+<g id="pump"><rect width="19" height="39" rx="2" fill="#fff"/><path fill="#04a59d" d="M0 18h19v21H0z"/><path fill="#16436b" d="M3 4h13v9H3zM-3 37h25v4H-3z"/><path d="M19 9q8 1 6 19t-6-5" fill="none" stroke="#123757" stroke-width="2"/></g>
+</defs>
+<path fill="url(#sky)" d="M10 152Q130 95 200 119T371 91T600 59V170H0"/>
+<path fill="#c2e6ec" d="M163 143v-38h23V81h22v44h17V69h15V53h9v16h13v74h210V91h34V45h25v73h10V78h31v42h28v39z"/>
+<path fill="#fff" d="M121 67q6-12 21-10 13-29 36-6 14-4 22 16zm285-38q4-9 17-8 12-21 27-1 15-2 19 9z"/>
+<circle cx="298" cy="54" r="31" fill="#ffcf71"/>
+<path fill="#84d1c2" d="M60 155q60-9 107-25t84 9h210q76-51 139-22v53H60"/>
+<use href="#tree" x="216" y="148"/><use href="#tree" x="560" y="145"/><use href="#tree" transform="translate(581 145) scale(.7)"/>
+<path fill="#a4c9d4" d="M25 170l230-28h345v28"/>
+<path d="M130 166l143-16h327" stroke="#fff" stroke-width="2" stroke-dasharray="29 14" fill="none"/>
+<path fill="#edfaff" d="M360 93h124v49H360z"/><path fill="#306784" d="M368 102h28v40h-28zm33 0h74v29h-74z"/>
+<path stroke="#fff" d="M425 102v29m23-29v29"/>
+<path d="M286 67h10v75h-10zm115 0h10v75h-10z" fill="#598499"/>
+<path fill="#5f95ab" d="M251 68h229l-39 15H292z"/>
+<path fill="#153f68" d="M251 49h179v21H251z"/><path fill="#087184" d="M430 49l50 13v10l-50-2z"/>
+<path fill="#04baa8" d="M251 65h179v6H251z"/>
+<use href="#pump" x="297" y="102"/><use href="#pump" x="378" y="102"/>
+<path fill="#21486c" d="M504 63h28v83h-28z"/><path fill="#0eb8a3" d="M504 92h28v9h-28z"/><path stroke="white" stroke-width="3" d="M509 109h18m-18 8h18m-18 8h18"/>
+<circle fill="#54d6c6" cx="518" cy="78" r="9"/><path fill="white" d="M510 83l7-11 9 8-8-3z"/>
+<g transform="translate(165 134)"><path fill="#137b93" d="M0 14l5-11 16-3 14-12h32L82 0l18 4 3 10z"/><path fill="#dbf7ff" d="M28 0l9-9h13v9zm26 0v-9h11l11 9z"/><circle cx="21" cy="14" r="8" fill="#193650"/><circle cx="82" cy="14" r="8" fill="#193650"/><circle cx="21" cy="14" r="4" fill="white"/><circle cx="82" cy="14" r="4" fill="white"/></g>
+</svg>
